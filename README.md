@@ -52,3 +52,6 @@ O programa solicita ao usuário, via console ou arquivo, os nomes dos arquivos d
 
 O projeto inclui o diagrama de classes UML para melhor visualização da arquitetura desenvolvida.
 
+<img width="1024" height="632" alt="image" src="https://github.com/user-attachments/assets/30bac768-ceaf-4a5f-b30c-d69944fc6a59" />
+
+
